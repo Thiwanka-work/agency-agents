@@ -8,7 +8,6 @@
 Thumbs.db
 
 # Editor directories and files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -85,3 +84,4 @@ integrations/hermes/agency-agents-router/
 integrations/vibe/agents/
 integrations/vibe/prompts/
 graphify-out/
+config.bat
